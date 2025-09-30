@@ -1,0 +1,19 @@
+# Python venv & cache
+.venv
+__pycache__
+.pyc
+
+# Local data & generated artifacts
+data
+vectorstore
+.db
+.log
+
+# Environment  secrets
+.env
+.env
+
+# OSeditor noise
+.DS_Store
+Thumbs.db
+.vscode
